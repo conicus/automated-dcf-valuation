@@ -13,7 +13,7 @@ class ValuationConfig:
     Currently optimized for the Indian Equity Market.
     """
     MARKET_RISK_PREMIUM = 0.075     # 7.5% MRP for Indian markets (includes Country Risk Premium)
-    CORPORATE_TAX_RATE = 0.2517     # ~25.17% effective Indian corporate tax rate
+    CORPORATE_TAX_RATE = 0.25       # 25% effective Indian corporate tax rate
     TERMINAL_GROWTH_RATE = 0.045    # 4.5% long-term growth (tracks Indian GDP/Inflation)
     PROJECTION_YEARS = 5            # Standard 5-year explicit forecast period
 
